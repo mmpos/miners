@@ -27,7 +27,7 @@
   "coins": {
     "AION": "--coin AION",
     "AE": "--algo C29AE",
-    "XTM": "--algo SHA3X",
+    "XTM": "--algo CR29",
     "KLS": "--algo KARLSENV2",
     "CFX": "--algo OCTOPUS",
     "RXD": "--algo RADIANT",
