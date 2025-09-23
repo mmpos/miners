@@ -1,0 +1,55 @@
+{
+  "name": "cryptix-fusion",
+  "project_id": {
+    "linux": "172"
+  },
+  "executables": {
+    "windows": "cryptix-fusion.exe",
+    "linux": "cryptix-fusion"
+  },
+  "pool_protocol": {
+    "tcp": "",
+    "tls": ""
+  },
+  "arguments": "$ALGO -u %user% $VARIANTS --http-enabled --http-port %api_port% --no-color",
+  "platforms": [],
+  "api_protocols": [
+    "xmrig"
+  ],
+  "api_port": 4030,
+  "coins": {
+    "CPAY": ""
+  },
+  "variants": [
+    {
+      "coins": [
+        "CPAY"
+      ],
+      "arguments": {
+        "cpu": "--use-cpu --threads $(nproc)",
+        "gpu": "--use-gpu --use-mixed",
+        "amd": "--use-gpu --use-amd",
+        "nvidia": "--use-gpu --use-nvidia"
+      },
+      "platforms": {
+        "cpu": [
+          "cpu_amd",
+          "cpu_intel"
+        ],
+        "gpu": [
+          "nvidia",
+          "amd_adl",
+          "amd_sysfs",
+          "intel_sysfs"
+        ],
+        "amd": [
+          "amd_adl",
+          "amd_sysfs"
+        ],
+        "nvidia": [
+          "nvidia"
+        ]
+      }
+    }
+  ]
+}
