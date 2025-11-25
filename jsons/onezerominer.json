@@ -9,6 +9,8 @@
     "linux": "onezerominer"
   },
   "arguments": "$ALGO -w %user% -o %pool_protocol%%pool_server%:%pool_port% --api-host 127.0.0.1 --api-port %api_port%",
+  "dual_arguments": "$ALGO -w %user% -o %pool_protocol%%pool_server%:%pool_port% $SECONDARY_ALGO --api-host 127.0.0.1 --api-port %api_port%",
+  "multi_coin": true,
   "platforms": [
     "amd_adl",
     "amd_sysfs",
@@ -23,6 +25,14 @@
     "XEL": "-a xelis",
     "CPAY": "-a cryptix",
     "QTC": "-a qhash"
+  },
+  "secondary_coins": {
+    "QTC": {
+      "coins": [
+        "XEL"
+      ],
+      "value": "--a2 qhash --o2 %pool_protocol:QTC%%pool_server:QTC%:%pool_port:QTC% --w2 %user:QTC% --p2 %password:QTC%"
+    }
   },
   "override_arguments": [
     {
