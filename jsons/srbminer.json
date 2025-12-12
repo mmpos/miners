@@ -38,7 +38,7 @@
     "RTM": "---disable-cpu -algorithm ghostrider",
     "MEWC": "--disable-cpu --algorithm meowpow",
     "KCN": "--disable-gpu --algorithm flex",
-    "XEL": "--disable-gpu --algorithm xelishashv2",
+    "XEL": "--disable-gpu --algorithm xelishashv3",
     "VISH": "--disable-gpu --algorithm yespower",
     "BIT": "--disable-gpu --algorithm aurum",
     "PYI": "--disable-cpu --algorithm pyrinhashv2",
