@@ -23,7 +23,6 @@
   ],
   "api_port": 4028,
   "coins": {
-    "XEL": "-c XEL",
     "RTM": "-c RTM",
     "SPR": "-c SPR",
     "KCN": "-a flex",
@@ -63,7 +62,6 @@
   "override_platforms": [
     {
       "coins": [
-        "XEL",
         "SPR",
         "KCN"
       ],

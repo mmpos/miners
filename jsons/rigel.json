@@ -44,7 +44,7 @@
     "KAS": "-a kheavyhash",
     "ALPH": "-a alephium",
     "IRON": "-a fishhash",
-    "XEL": "-a xelishashv2"
+    "XEL": "-a xelishashv3"
   },
   "secondary_coins": {
     "XTM": {
