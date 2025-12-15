@@ -26,6 +26,7 @@
     "CFX": "-a octopus",
     "RVN": "-a kawpow",
     "NEOX": "-a kawpow",
+    "QUAI": "-a kawpow",
     "HNS": "-a hns",
     "ETH": "-a ethash",
     "ETC": "-a etchash",

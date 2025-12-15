@@ -37,6 +37,7 @@
     "SERO": "-c SERO",
     "ZANO": "-c ZANO",
     "RVN": "-c RVN",
+    "QUAI": "-c RVN",
     "IRON": "-c IRON"
   },
   "secondary_coins": {
