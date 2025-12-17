@@ -30,7 +30,7 @@
     "HTN": "--disable-cpu --algorithm hoohash",
     "XTM": "--disable-cpu --algorithm sha3x",
     "MBC": "--disable-gpu --algorithm yespower2b",
-    "QUAI": "--disable-cpu --algorithm progpow_quai",
+    "QUAI": "--disable-cpu --algorithm kawpow",
     "CLORE": "--disable-cpu --algorithm kawpow",
     "ZANO": "--disable-cpu --algorithm progpow_zano",
     "EVR": "--disable-cpu --algorithm evrprogpow",

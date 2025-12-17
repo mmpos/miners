@@ -25,7 +25,7 @@
   ],
   "api_port": 4028,
   "coins": {
-    "QUAI": "-a progpow-quai",
+    "QUAI": "-a kawpow",
     "PLSR": "-a curvehash",
     "RXD": "-a sha512256d",
     "EVR": "-a evrprogpow",

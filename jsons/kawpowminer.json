@@ -31,7 +31,8 @@
     {
       "coins": [
         "RVN",
-        "NEOX"
+        "NEOX",
+        "QUAI"
       ],
       "arguments": {
         "amd": "-G",

@@ -25,6 +25,7 @@
   "coins": {
     "VTC": "--algo verthash",
     "NEOX": "--algo kawpow",
+    "QUAI": "--algo kawpow",
     "ETH": "--algo ethash",
     "ETC": "--algo etchash"
   }

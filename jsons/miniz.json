@@ -31,6 +31,7 @@
     "TLS": "--par=meraki",
     "RVN": "--par=kawpow",
     "NEOX": "--par=kawpow",
+    "QUAI": "--par=kawpow",
     "ETC": "--par=etchash",
     "ETH": "--par=ethash",
     "SAFE": "--par=192,7 --pers Safecoin",

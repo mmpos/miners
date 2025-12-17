@@ -26,7 +26,7 @@
     "RVN": "--coin rvn -a kawpow",
     "ZANO": "-a progpowz",
     "XTM": "-a sha3x",
-    "QUAI": "-a quai",
+    "QUAI": "--coin rvn -a kawpow",
     "TON": "-a sha256ton",
     "ABEL": "-a abelian",
     "AIPG": "--coin aipg -a kawpow",

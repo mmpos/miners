@@ -28,9 +28,9 @@
     "ERG": "-coin ergo",
     "CFX": "-coin cfx",
     "RVN": "-coin rvn",
+    "QUAI": "-coin rvn",
     "ETC": "-coin etc",
     "UBQ": "-coin ubq",
-    "FIRO": "-coin firo",
     "VTC": "-coin vtc"
   },
   "override_platforms": [
@@ -71,7 +71,6 @@
         "ERG",
         "CFX",
         "RVN",
-        "FIRO",
         "VTC"
       ],
       "value": "$ALGO -noLog true -memTweak 0 -mport -%api_port% -webPort 0 -wallet %user% -rigName %rig_name%%miner_id% -pool1 %pool_server%:%pool_port%"
@@ -81,7 +80,6 @@
     {
       "coins": [
         "ERG",
-        "FIRO",
         "UBQ",
         "VTC"
       ],
