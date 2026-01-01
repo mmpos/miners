@@ -11,7 +11,7 @@
   "pool_protocol": {
     "tcp": ""
   },
-  "arguments": "-host %pool_server%:%pool_port% -wallet %wallet_address% -worker %rig_name%%miner_id%",
+  "arguments": "-host %pool_server%:%pool_port% -wallet %wallet_address% -worker %rig_name%%miner_id% -api 127.0.0.1:%api_port%",
   "platforms": [
     "nvidia"
   ],
