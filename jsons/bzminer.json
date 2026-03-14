@@ -40,7 +40,9 @@
     "KAS": "-a kaspa",
     "KLS": "-a karlsen",
     "ERG": "-a ergo",
-    "NEOX": "-a neoxa"
+    "NEOX": "-a neoxa",
+    "XEL": "-a xelis",
+    "VRSC": "-a verus"
   },
   "secondary_coins": {
     "WART": {
@@ -63,5 +65,17 @@
       ],
       "value": "--a2 alph --p2 %pool_protocol:ALPH%%pool_server:ALPH%:%pool_port:ALPH% --w2 %wallet_address:ALPH% --r2 %rig_name%%miner_id%"
     }
-  }
+  },
+  "override_platforms": [
+    {
+      "coins": [
+        "XEL",
+        "VRSC"
+      ],
+      "values": [
+        "cpu_amd",
+        "cpu_intel"
+      ]
+    }
+  ]
 }
