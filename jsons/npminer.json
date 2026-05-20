@@ -1,0 +1,31 @@
+{
+  "name": "npminer",
+  "project_id": {
+    "linux": "175"
+  },
+  "executables": {
+    "windows": "npminer.exe",
+    "linux": "npminer"
+  },
+  "pool_protocol": {
+    "tcp": "stratum+tcp://",
+    "tls": "stratum+ssl://"
+  },
+  "arguments": "$ALGO -o %pool_protocol%%pool_server%:%pool_port% -u %user% -p %password% --api-port %api_port% --api-bind 127.0.0.1",
+  "platforms": [
+    "amd_sysfs",
+    "amd_adl",
+    "nvidia"
+  ],
+  "api_protocols": [
+    "npminer"
+  ],
+  "api_port": 42330,
+  "coins": {
+    "XEL": "-a xelishash",
+    "CPAY": "-a cryptix",
+    "HTN": "-a hoohash",
+    "VE": "-a memhash",
+    "CAP": "-a capstash"
+  }
+}
