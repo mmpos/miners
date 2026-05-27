@@ -47,6 +47,7 @@
     "SERO": "-a progpow-sero",
     "VEIL": "-a progpow-veil",
     "RTM": "-a ghostrider",
-    "QTC": "-a qhash"
+    "QTC": "-a qhash",
+    "PRL": "-a pearlhash"
   }
 }
