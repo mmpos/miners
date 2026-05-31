@@ -42,7 +42,8 @@
     "ERG": "-a ergo",
     "NEOX": "-a neoxa",
     "XEL": "-a xelis",
-    "VRSC": "-a verus"
+    "VRSC": "-a verus",
+    "PRL": "-a pearl"
   },
   "secondary_coins": {
     "WART": {
@@ -70,7 +71,8 @@
     {
       "coins": [
         "XEL",
-        "VRSC"
+        "VRSC",
+        "PRL"
       ],
       "values": [
         "cpu_amd",
