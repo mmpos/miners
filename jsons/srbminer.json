@@ -72,7 +72,8 @@
     "FIRO": "--disable-cpu --algorithm firopow",
     "DCR": "--disable-cpu --algorithm blake3_decred",
     "LAX": "--disable-cpu --algorithm xhash",
-    "QTC": "--disable-cpu --algorithm qhash"
+    "QTC": "--disable-cpu --algorithm qhash",
+    "PRL": "--disable-cpu --algorithm pearlhash"
   },
   "secondary_coins": {
     "XTM": {
