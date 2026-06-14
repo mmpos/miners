@@ -26,6 +26,7 @@
     "CPAY": "-a cryptix",
     "HTN": "-a hoohash",
     "VE": "-a memhash",
-    "CAP": "-a capstash"
+    "CAP": "-a capstash",
+    "PRL": "-a pearlhash"
   }
 }
