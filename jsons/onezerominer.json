@@ -24,7 +24,8 @@
     "DNX": "-a dynex",
     "XEL": "-a xelis",
     "CPAY": "-a cryptix",
-    "QTC": "-a qhash"
+    "QTC": "-a qhash",
+    "PRL": "-a pearl"
   },
   "secondary_coins": {
     "QTC": {
