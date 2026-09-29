@@ -31,7 +31,6 @@
     "EVR": "-a evrprogpow",
     "TLS": "-a progpow-telestai",
     "NEXA": "-a nexapow",
-    "BBR": "-a wildkeccak",
     "GRV": "-a x16r",
     "XMN": "-a x16r",
     "BSD": "-a xevan",
@@ -45,7 +44,6 @@
     "NEOX": "-a kawpow",
     "ZANO": "-a progpowz",
     "SERO": "-a progpow-sero",
-    "VEIL": "-a progpow-veil",
     "RTM": "-a ghostrider",
     "QTC": "-a qhash",
     "PRL": "-a pearlhash"
