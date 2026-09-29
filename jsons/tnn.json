@@ -11,12 +11,8 @@
     "tcp": "",
     "tls": "stratum+ssl://"
   },
-  "arguments": "$ALGO --stratum --daemon-address %pool_protocol%%pool_server% --port %pool_port% --wallet %user% --threads $(nproc) --broadcast --dev-fee 1",
-  "platforms": [
-    "cpu_amd",
-    "cpu_intel",
-    "cpu_arm64"
-  ],
+  "arguments": "$ALGO --stratum --daemon-address %pool_protocol%%pool_server% --port %pool_port% --wallet %user% --broadcast --dev-fee 1 $VARIANTS",
+  "platforms": [],
   "api_protocols": [
     "miner-script"
   ],
@@ -27,6 +23,49 @@
     "XEL": "--XEL",
     "XMR": "--randomx",
     "XTM": "--randomx",
-    "ZEPH": "--randomx"
-  }
+    "ZEPH": "--randomx",
+    "PRL": "--prl"
+  },
+  "variants": [
+    {
+      "coins": [
+        "XEL",
+        "PRL"
+      ],
+      "arguments": {
+        "cpu": "--threads $(nproc)",
+        "gpu": "--no-cpu"
+      },
+      "platforms": {
+        "cpu": [
+          "cpu_amd",
+          "cpu_intel"
+        ],
+        "gpu": [
+          "amd_sysfs",
+          "amd_adl",
+          "nvidia"
+        ]
+      }
+    },
+    {
+      "coins": [
+        "DERO",
+        "SPR",
+        "XMR",
+        "XTM",
+        "ZEPH"
+      ],
+      "arguments": {
+        "cpu": "--threads $(nproc)"
+      },
+      "platforms": {
+        "cpu": [
+          "cpu_amd",
+          "cpu_intel",
+          "cpu_arm64"
+        ]
+      }
+    }
+  ]
 }
