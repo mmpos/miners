@@ -12,8 +12,8 @@
     "tcp": "stratum+tcp://",
     "tls": "stratum+ssl://"
   },
-  "arguments": "$ALGO -p %pool_protocol%%pool_server%:%pool_port% -w %wallet_address% -r %rig_name%%miner_id% --http_enabled 1 --http_port %api_port% --nc 1",
-  "dual_arguments": "$ALGO -p %pool_protocol%%pool_server%:%pool_port% -w %wallet_address% -r %rig_name%%miner_id% $SECONDARY_ALGO --http_enabled 1 --http_port %api_port% --nc 1",
+  "arguments": "$ALGO -p %pool_protocol%%pool_server%:%pool_port% -w %wallet_address% -r %rig_name%%miner_id% --set http_enabled=true --set http_port=%api_port%",
+  "dual_arguments": "$ALGO -p %pool_protocol%%pool_server%:%pool_port% -w %wallet_address% -r %rig_name%%miner_id% $SECONDARY_ALGO --set http_enabled=true --set http_port=%api_port%",
   "multi_coin": true,
   "platforms": [
     "nvidia",
@@ -26,45 +26,35 @@
   ],
   "api_port": 4014,
   "coins": {
-    "ETH": "-a ethash",
     "ETC": "-a etchash",
-    "WART": "-a warthog",
-    "DCR": "-a decred",
-    "DNX": "-a dynex",
-    "CLORE": "-a clore",
-    "XNA": "-a nexa",
-    "IRON": "-a fishhash",
-    "ALPH": "-a alph",
-    "RXD": "-a radiant",
+    "ETH": "-a ethw",
     "RVN": "-a rvn",
-    "KAS": "-a kaspa",
-    "KLS": "-a karlsen",
-    "ERG": "-a ergo",
+    "XNA": "-a xna",
     "NEOX": "-a neoxa",
+    "MEWC": "-a meowcoin",
+    "CLORE": "-a clore",
+    "ERG": "-a ergo",
+    "NEXA": "-a nexa",
+    "WART": "-a warthog",
     "XEL": "-a xelis",
     "VRSC": "-a verus",
-    "PRL": "-a pearl"
+    "PRL": "-a pearl",
+    "XMR": "-a xmr",
+    "ZEPH": "-a zeph",
+    "SAL": "-a sal",
+    "CCX": "-a cn/gpu",
+    "RYO": "-a cn/gpu",
+    "XTM": "-a c29",
+    "QUAN": "-a quantus"
   },
   "secondary_coins": {
     "WART": {
       "coins": [
         "ERG",
         "ETH",
-        "ETC",
-        "KLS",
-        "IRON"
+        "ETC"
       ],
       "value": "--a2 warthog --p2 %pool_protocol:WART%%pool_server:WART%:%pool_port:WART% --w2 %wallet_address:WART% --r2 %rig_name%%miner_id%"
-    },
-    "ALPH": {
-      "coins": [
-        "ERG",
-        "ETH",
-        "ETC",
-        "KLS",
-        "IRON"
-      ],
-      "value": "--a2 alph --p2 %pool_protocol:ALPH%%pool_server:ALPH%:%pool_port:ALPH% --w2 %wallet_address:ALPH% --r2 %rig_name%%miner_id%"
     }
   },
   "override_platforms": [
@@ -72,7 +62,13 @@
       "coins": [
         "XEL",
         "VRSC",
-        "PRL"
+        "PRL",
+        "WART",
+        "NEXA",
+        "XMR",
+        "ZEPH",
+        "SAL",
+        "QUAN"
       ],
       "values": [
         "cpu_amd",
