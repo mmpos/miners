@@ -46,6 +46,8 @@
     "SERO": "-a progpow-sero",
     "RTM": "-a ghostrider",
     "QTC": "-a qhash",
-    "PRL": "-a pearlhash"
+    "PRL": "-a pearlhash",
+    "NACR": "-a pearlhash"
+
   }
 }

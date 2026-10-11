@@ -55,7 +55,8 @@
     "ETC": "--algo ETCHASH",
     "ERG": "--algo AUTOLYKOS2",
     "XWP": "--algo CR29-32",
-    "PRL": "--algo PEARLHASH"
+    "PRL": "--algo PEARLHASH",
+    "NACR": "--algo PEARLHASH"
   },
   "secondary_coins": {
     "XTM": {

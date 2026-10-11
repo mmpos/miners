@@ -74,7 +74,8 @@
     "LAX": "--disable-cpu --algorithm xhash",
     "QTC": "--disable-cpu --algorithm qhash",
     "QUAN": "--disable-cpu --algorithm quantus",
-    "PRL": "--disable-cpu --algorithm pearlhash"
+    "PRL": "--disable-cpu --algorithm pearlhash",
+    "NACR": "--disable-cpu --algorithm pearlhash"
   },
   "secondary_coins": {
     "XTM": {
