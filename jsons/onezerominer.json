@@ -25,7 +25,8 @@
     "XEL": "-a xelis",
     "CPAY": "-a cryptix",
     "QTC": "-a qhash",
-    "PRL": "-a pearl"
+    "PRL": "-a pearl",
+    "NACR": "-a pearl"
   },
   "secondary_coins": {
     "QTC": {

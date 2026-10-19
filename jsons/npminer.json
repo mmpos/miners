@@ -27,6 +27,7 @@
     "HTN": "-a hoohash",
     "VE": "-a memhash",
     "CAP": "-a capstash",
-    "PRL": "-a pearl"
+    "PRL": "-a pearl",
+    "NACR": "-a pearl"
   }
 }
