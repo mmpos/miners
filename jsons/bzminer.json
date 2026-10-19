@@ -12,8 +12,8 @@
     "tcp": "stratum+tcp://",
     "tls": "stratum+ssl://"
   },
-  "arguments": "$ALGO -p %pool_protocol%%pool_server%:%pool_port% -w %wallet_address% -r %rig_name%%miner_id% --set http_enabled=true --set http_port=%api_port%",
-  "dual_arguments": "$ALGO -p %pool_protocol%%pool_server%:%pool_port% -w %wallet_address% -r %rig_name%%miner_id% $SECONDARY_ALGO --set http_enabled=true --set http_port=%api_port%",
+  "arguments": "$ALGO -p %pool_protocol%%pool_server%:%pool_port% -w %wallet_address% -r %rig_name%%miner_id% --set http_enabled=true --set http_port=%api_port% $VARIANTS",
+  "dual_arguments": "$ALGO -p %pool_protocol%%pool_server%:%pool_port% -w %wallet_address% -r %rig_name%%miner_id% $SECONDARY_ALGO --set http_enabled=true --set http_port=%api_port% $VARIANTS",
   "multi_coin": true,
   "platforms": [
     "nvidia",
@@ -63,7 +63,6 @@
       "coins": [
         "XEL",
         "VRSC",
-        "PRL",
         "WART",
         "NEXA",
         "XMR",
@@ -75,6 +74,37 @@
         "cpu_amd",
         "cpu_intel"
       ]
+    },
+    {
+      "coins": [
+        "PRL",
+        "NACR"
+      ],
+      "values": []
+    }
+  ],
+  "variants": [
+    {
+      "coins": [
+        "PRL",
+        "NACR"
+      ],
+      "arguments": {
+        "cpu": "--cpu",
+        "gpu": "--cpu 0"
+      },
+      "platforms": {
+        "cpu": [
+          "cpu_amd",
+          "cpu_intel"
+        ],
+        "gpu": [
+          "nvidia",
+          "amd_adl",
+          "amd_sysfs",
+          "intel_sysfs"
+        ]
+      }
     }
   ]
 }
