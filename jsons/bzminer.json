@@ -67,8 +67,7 @@
         "NEXA",
         "XMR",
         "ZEPH",
-        "SAL",
-        "QUAN"
+        "SAL"
       ],
       "values": [
         "cpu_amd",
@@ -78,7 +77,8 @@
     {
       "coins": [
         "PRL",
-        "NACR"
+        "NACR",
+        "QUAN"
       ],
       "values": []
     }
@@ -87,7 +87,8 @@
     {
       "coins": [
         "PRL",
-        "NACR"
+        "NACR",
+        "QUAN"
       ],
       "arguments": {
         "cpu": "--cpu",
