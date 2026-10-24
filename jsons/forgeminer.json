@@ -18,6 +18,9 @@
     "amd_adl",
     "nvidia"
   ],
+  "api_protocols": [
+    "forgeminer"
+  ],
   "api_port": 7777,
   "coins": {
     "QUAN": "--algorithm quantus",
