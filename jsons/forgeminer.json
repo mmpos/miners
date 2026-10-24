@@ -1,0 +1,33 @@
+{
+  "name": "forgeminer",
+  "project_id": {
+    "linux": "176",
+    "windows": "177"
+  },
+  "executables": {
+    "windows": "forge.exe",
+    "linux": "forge"
+  },
+  "pool_protocol": {
+    "tcp": "",
+    "tls": "ssl://"
+  },
+  "arguments": "$ALGO --pool %pool_protocol%%pool_server%:%pool_port% --wallet %wallet_address% --worker %rig_name%%miner_id% --password %password% --api-bind 127.0.0.1:%api_port% --no-color",
+  "platforms": [
+    "amd_sysfs",
+    "amd_adl",
+    "nvidia"
+  ],
+  "api_port": 7777,
+  "coins": {
+    "QUAN": "--algorithm quantus",
+    "RVN": "--algorithm kawpow --coin rvn",
+    "QUAI": "--algorithm kawpow --coin quai",
+    "XNA": "--algorithm kawpow --coin xna",
+    "CFX": "--algorithm cfx",
+    "XEL": "--algorithm xelis",
+    "CPAY": "--algorithm cryptix",
+    "QTC": "--algorithm qhash",
+    "PRL": "--algorithm pearlhash"
+  }
+}
