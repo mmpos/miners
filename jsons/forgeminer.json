@@ -31,6 +31,8 @@
     "XEL": "--algorithm xelis",
     "CPAY": "--algorithm cryptix",
     "QTC": "--algorithm qhash",
-    "PRL": "--algorithm pearlhash"
+    "PRL": "--algorithm pearlhash",
+    "NEB": "--algorithm neb",
+    "PROX": "--algorithm prox"
   }
 }
