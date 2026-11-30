@@ -10,7 +10,7 @@
   "pool_protocol": {
     "tcp": "stratum+tcp://"
   },
-  "arguments": "--user \"%user%\" --pool \"%pool_server%:%pool_port%\" --reflash true --default-clock 300 --default-max-temp 80",
+  "arguments": "$ALGO --user \"%user%\" --pool \"%pool_server%:%pool_port%\" --reflash true --default-clock 300 --default-max-temp 80",
   "platforms": [
     "fpga_unkn",
     "fpga_unkn_xilinx",
@@ -25,6 +25,8 @@
   ],
   "api_port": 0,
   "coins": {
-    "XTM": ""
+    "XTM": "--coin XTM",
+    "QUAN": "--coin QUAN",
+    "NOID": "--coin NOID"
   }
 }

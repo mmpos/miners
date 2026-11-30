@@ -33,6 +33,7 @@
     "QTC": "--algorithm qhash",
     "PRL": "--algorithm pearlhash",
     "NEB": "--algorithm neb",
-    "PROX": "--algorithm prox"
+    "PROX": "--algorithm prox",
+    "NOID": "--algorithm noid"
   }
 }
