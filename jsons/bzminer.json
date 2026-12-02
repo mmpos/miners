@@ -46,7 +46,8 @@
     "CCX": "-a cn/gpu",
     "RYO": "-a cn/gpu",
     "XTM": "-a c29",
-    "QUAN": "-a quantus"
+    "QUAN": "-a quantus",
+    "NEB": "-a nebhash"
   },
   "secondary_coins": {
     "WART": {

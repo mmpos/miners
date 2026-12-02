@@ -76,7 +76,8 @@
     "QUAN": "--disable-cpu --algorithm quantus",
     "PRL": "--disable-cpu --algorithm pearlhash",
     "NACR": "--disable-cpu --algorithm pearlhash",
-    "NEB": "--disable-cpu --algorithm neb"
+    "NEB": "--disable-cpu --algorithm neb",
+    "NOID": "--disable-cpu --algorithm noid"
 
   },
   "secondary_coins": {
