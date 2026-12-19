@@ -34,6 +34,7 @@
     "PRL": "--algorithm pearlhash",
     "NEB": "--algorithm neb",
     "PROX": "--algorithm prox",
-    "NOID": "--algorithm noid"
+    "NOID": "--algorithm noid",
+    "LAX": "--algorithm xhash"
   }
 }

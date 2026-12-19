@@ -47,7 +47,8 @@
     "RYO": "-a cn/gpu",
     "XTM": "-a c29",
     "QUAN": "-a quantus",
-    "NEB": "-a nebhash"
+    "NEB": "-a nebhash",
+    "TRAI": "-a tenrai"
   },
   "secondary_coins": {
     "WART": {
