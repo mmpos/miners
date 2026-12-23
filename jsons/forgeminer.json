@@ -35,6 +35,7 @@
     "NEB": "--algorithm neb",
     "PROX": "--algorithm prox",
     "NOID": "--algorithm noid",
-    "LAX": "--algorithm xhash"
+    "LAX": "--algorithm xhash",
+    "CSD": "--algorithm csd"
   }
 }
