@@ -1,0 +1,26 @@
+{
+  "name": "opminer",
+  "project_id": {
+    "linux": "178",
+    "windows": "179"
+  },
+  "executables": {
+    "windows": "opminer.exe",
+    "linux": "opminer"
+  },
+  "pool_protocol": {
+    "tcp": "stratum+tcp://",
+    "tls": "stratum+ssl://"
+  },
+  "arguments": "$ALGO --pool %pool_protocol%%pool_server%:%pool_port% --user %user% --pass %password% --api-port %api_port%",
+  "platforms": [
+    "nvidia"
+  ],
+  "api_protocols": [
+    "opminer"
+  ],
+  "api_port": 4078,
+  "coins": {
+    "PRL": "-a pearl"
+  }
+}
