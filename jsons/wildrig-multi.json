@@ -48,6 +48,5 @@
     "QTC": "-a qhash",
     "PRL": "-a pearlhash",
     "NACR": "-a pearlhash"
-
   }
 }

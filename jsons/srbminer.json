@@ -78,7 +78,6 @@
     "NACR": "--disable-cpu --algorithm pearlhash",
     "NEB": "--disable-cpu --algorithm neb",
     "NOID": "--disable-cpu --algorithm noid"
-
   },
   "secondary_coins": {
     "XTM": {
