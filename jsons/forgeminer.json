@@ -36,6 +36,7 @@
     "PROX": "--algorithm prox",
     "NOID": "--algorithm noid",
     "LAX": "--algorithm xhash",
+    "TRAI": "--algorithm tenq",
     "CSD": "--algorithm csd"
   }
 }

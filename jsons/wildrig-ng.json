@@ -1,0 +1,43 @@
+{
+  "name": "wildrig-ng",
+  "project_id": {
+    "linux": "180",
+    "windows": "181"
+  },
+  "executables": {
+    "windows": "wildrig-ng.exe",
+    "linux": "wildrig-ng"
+  },
+  "pool_protocol": {
+    "tcp": "stratum+tcp://",
+    "tls": "stratum+tcps://"
+  },
+  "arguments": "$ALGO -o %pool_protocol%%pool_server%:%pool_port% -u %user% -p %password% --api-port %api_port% --ui-plain",
+  "platforms": [
+    "amd_adl",
+    "amd_sysfs",
+    "nvidia",
+    "intel_sysfs"
+  ],
+  "api_protocols": [
+    "wildrig"
+  ],
+  "api_port": 4049,
+  "coins": {
+    "RVN": "-a kawpow",
+    "QUAI": "-a kawpow",
+    "CLORE": "-a kawpow",
+    "NEOX": "-a kawpow",
+    "ZANO": "-a progpowz",
+    "XEL": "-a xelishashv3",
+    "QTC": "-a qhash",
+    "CFX": "-a octopus",
+    "NEXA": "-a nexapow",
+    "NEB": "-a nebhash",
+    "NOID": "-a noid",
+    "PRL": "-a pearlhash",
+    "NACR": "-a pearlhash",
+    "ERG": "-a autolykos2",
+    "QUAN": "-a quantus"
+  }
+}
