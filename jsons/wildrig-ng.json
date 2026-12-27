@@ -10,7 +10,7 @@
   },
   "pool_protocol": {
     "tcp": "stratum+tcp://",
-    "tls": "stratum+tcps://"
+    "tls": "stratum+ssl://"
   },
   "arguments": "$ALGO -o %pool_protocol%%pool_server%:%pool_port% -u %user% -p %password% --api-port %api_port% --ui-plain",
   "platforms": [
