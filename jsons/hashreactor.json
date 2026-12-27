@@ -10,7 +10,7 @@
   "pool_protocol": {
     "tcp": "stratum+tcp://"
   },
-  "arguments": "$ALGO --user \"%user%\" --pool \"%pool_server%:%pool_port%\" --reflash true --default-clock 300 --default-max-temp 80",
+  "arguments": "$ALGO --user \"%user%\" --pool \"%pool_server%:%pool_port%\" --reflash true --default-clock 300 --default-max-temp 80 --api-port %api_port%",
   "platforms": [
     "fpga_unkn",
     "fpga_unkn_xilinx",
@@ -23,10 +23,11 @@
   "api_protocols": [
     "miner-script"
   ],
-  "api_port": 0,
+  "api_port": 41280,
   "coins": {
-    "XTM": "--coin XTM",
     "QUAN": "--coin QUAN",
-    "NOID": "--coin NOID"
+    "NOID": "--coin NOID",
+    "PROX": "--coin PROX",
+    "CSD": "--coin CSD"
   }
 }
